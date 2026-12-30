@@ -1,0 +1,10 @@
+.env
+*.session*
+*.pyc
+__pycache__/
+downloads/
+*.mp4
+*.m4a
+cookies*.txt
+.venv/
+*.log
